@@ -61,4 +61,9 @@ Aplicação web que **eliminou o controle em papel** dos empréstimos diários d
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_Teixeira-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-teixeira-ti/)
+Vamos conversar sobre Infraestrutura, DevOps ou Automação? Me chame no LinkedIn!
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/alex-teixeira-ti/"><img src="https://img.shields.io/badge/LinkedIn-Alex_Teixeira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/alexteixeira59"><img src="https://img.shields.io/badge/GitHub-alexteixeira59-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
