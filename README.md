@@ -1,6 +1,6 @@
 ### Olá, eu sou o Alex Teixeira! 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_Teixeira-0A66C2?style=flat-square)](https://www.linkedin.com/in/alex-teixeira-ti/)
+[![GitHub](https://img.shields.io/badge/GitHub-alexteixeira59-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/alexteixeira59) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_Teixeira-0A66C2?style=flat-square)](https://www.linkedin.com/in/alex-teixeira-ti/)
 
 - 🔭 Atualmente em **Suporte e Infraestrutura de TI** na Secretaria Municipal da Saúde de São Paulo
 - 🎓 Bacharel em Ciência da Computação
