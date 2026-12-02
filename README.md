@@ -1,5 +1,7 @@
 ### Olá, eu sou o Alex Teixeira! 👋
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_Teixeira-0A66C2?style=flat-square)](https://www.linkedin.com/in/alex-teixeira-ti/)
+
 - 🔭 Atualmente em **Suporte e Infraestrutura de TI** na Secretaria Municipal da Saúde de São Paulo
 - 🎓 Bacharel em Ciência da Computação
 - 🌱 Estudando **Docker, Kubernetes, Terraform, AWS** e **Observabilidade** (Prometheus & Grafana)
